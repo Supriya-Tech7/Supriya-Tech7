@@ -24,74 +24,37 @@
 <tr>
 <td width="55%" valign="top">
 
-# ✨ About Me
 
-👩‍💻 Tech Explorer | Passionate Developer | Knowledge Seeker  
+## About Me
+I am a Diploma student in Information Technology at Jawaharlal Nehru Institute of Computer and Technology, India.
 
-🌍 From India 🇮🇳 | 🚀 Turning Ideas into Code  
-
-<br>
-
-- 🔭 Exploring *AI, ML, Data Science & Full Stack Development*
-- 🌱 Currently learning *Java, MERN Stack, DSA & AI/ML*
-- ⚡ Practicing *Data Structures & Algorithms*
-- 🚀 Contributing to *Open Source Projects*
-- 💡 Interested in innovative and real-world projects
-- 🧠 Love solving coding & problem-solving challenges
-- 📚 Always learning and exploring new technologies
-
-<br>
-
-<div align="center">
-
-<img width="90%" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
-
-</div>
-
-<br>
+My research interests lie at the intersection of Artificial Intelligence, Machine Learning, Computer Vision, and Generative Modeling. I enjoy building AI-powered tools and automation projects, and I am actively exploring new areas within the field.
 
 
----
+## Education
+Jawaharlal Nehru Institute of Computer and Technology
+India  ·  Diploma in Information Technology
+Nov. 2025 – Present
 
-# 🛠️ Tech Stack
+Dhubulia Deshbandhu High School
+India  ·  Science Stream  ·  Graduation in 3 Years
+Ranked 4th in Science Department  ·  Cumulative Percentage: 84 / 100
+Jun. 2022 – May 2025
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,html,css,react,nodejs,express,mongodb,mysql,bootstrap,tailwind,tensorflow,git,github,vscode&perline=6"/>
-</p>
+## Experience
+AI Intern @ Edunet Foundation, IBM SkillsBuild
+( Advisor: AICTE  ·  Virtual Internship )
+
+Completed a 6-week AICTE virtual internship on AI. Developed an independent project under expert mentorship and submitted the final presentation.
+May 2026 – Jun. 2026
+
+Python Development Intern @ Pinnacle Labs
+( Virtual Internship )
+
+Worked on Python-based development during a 4-week internship. Built projects including an Alarm Clock with audio alerts and a Basic Calculator.
+Mar. 2026 – Apr. 2026
 
 <br>
-
-# 🌟 Current Focus
-
-Full Stack Development
-Artificial Intelligence
-Machine Learning
-Data Science
-DSA & Problem Solving
-Open Source Contributions
-
-
-</td>
-
-<td width="45%" valign="top">
-
-<div align="center">
-
-<img align="center" width="100%" src="https://media.tenor.com/rePDfDWO3XoAAAAd/hacking.gif"/>
-
-<br><br>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Supriya-Tech7&show_icons=true&theme=tokyonight&hide_border=true&border_radius=20&rank_icon=github"/>
-
-</div>
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
 
 # 📊 GitHub Analytics
 
